@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Dhruv Tiple 👋
 
-<!--
-**dhruvtiple/dhruvtiple** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Telecommunication Engineering Student  
+🌐 Interested in Computer Networking & Telecommunications  
+🔐 Exploring Cybersecurity and Network Security
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing Electronics & Telecommunication Engineering.
+- 🌐 Learning Computer Networking, Routing & Switching.
+- 📡 Exploring Telecommunications and Network Technologies.
+- 🔐 Interested in Cybersecurity and Network Security.
+- 📚 Continuously learning and working on technical projects.
+
+## 🛠️ Technical Skills
+
+- **Networking:** TCP/IP, OSI Model, Subnetting, Routing & Switching
+- **Cybersecurity:** Cybersecurity Fundamentals, Network Security
+- **Programming Languages:** C++, Python, Java
+- **Networking Tools:** Cisco Packet Tracer
+
+## 📜 Certifications & Learning
+
+- Cisco Networking Academy – Exploring Networking
+- CCNA – Currently Learning
+
+## 📂 Projects
+
+Explore my repositories to see my academic projects, practical implementations, and technical experiments.
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Dhruv Tiple](https://www.linkedin.com/in/dhruv-tiple-557974343/)
+- **GitHub:** [dhruvtiple](https://github.com/dhruvtiple)
+
+---
+
+⭐ *Learning, exploring, and building a strong foundation in networking and telecommunications.*
