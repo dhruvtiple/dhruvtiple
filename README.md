@@ -6,8 +6,6 @@
 
 ## 🚀 About Me
 
-- 🎓 Pursuing Electronics & Telecommunication Engineering.
-- 🌐 Learning Computer Networking, Routing & Switching.
 - 📡 Exploring Telecommunications and Network Technologies.
 - 🔐 Interested in Cybersecurity and Network Security.
 - 📚 Continuously learning and working on technical projects.
